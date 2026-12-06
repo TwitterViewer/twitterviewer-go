@@ -11,7 +11,7 @@ import (
 )
 
 // Version is the version of this module, sent in the User-Agent header.
-const Version = "0.1.1"
+const Version = "0.1.2"
 
 // Defaults used by [NewClient].
 const (
